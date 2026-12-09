@@ -27,7 +27,7 @@ Learn how to use IBM Bob to automatically generate and maintain project document
 - **Topics**: Documentation generation, custom modes, task automation
 - **Prerequisites**: IBM Bob installed
 - **Estimated time**: 30-45 minutes
-- **Files**: 
+- **Files**:
   - `ai-documentation-with-ibm-bob.md` - Main tutorial
   - `assets/` - Screenshots and images
 
@@ -36,7 +36,7 @@ Build and integrate Model Context Protocol (MCP) servers with IBM Bob for enhanc
 - **Topics**: MCP server development, arXiv integration, watsonx Orchestrate integration
 - **Prerequisites**: Node.js, TypeScript, IBM Bob
 - **Estimated time**: 60-90 minutes
-- **Files**: 
+- **Files**:
   - `mcp-integration-ibm-bob.md` - Main tutorial
   - `arxiv-server/` - Complete MCP server implementation
   - `images/` - Tutorial screenshots
@@ -49,6 +49,23 @@ Build and integrate Model Context Protocol (MCP) servers with IBM Bob for enhanc
   - **Files**:
     - `llm-code-review-with-ibm-bob.md` - Main tutorial
     - `examples/` - Sample repositories and config files
+
+### 4. **AI Pair Programming with IBM Bob** (`ai-pair-programming-ibm-bob/`)
+Learn how to use IBM Bob as an AI pair programming assistant to plan, build, explain, test and document a simple To-Do API.
+- **Topics**: AI pair programming, FastAPI, Literate Coding mode, test and documentation generation
+- **Prerequisites**: IBM Bob installed, Python 3.10 or later, basic REST API knowledge
+- **Files**:
+  - `ai-pair-programming-with-ibm-bob.md` - Main tutorial
+  - `assets/` - Tutorial screenshots
+
+### 5. **Shift Left Security with IBM Bob** (`shift-left-security-ibm-bob/`)
+Learn how to use IBM Bob to design, test and fix a booking ownership gap in the Galaxium Travels application using a test-first, human-approved workflow.
+- **Topics**: Shift-left security, Ask and Plan modes, security test-first development, REST validation
+- **Prerequisites**: IBM Bob installed, Python 3, Node.js, familiarity with REST APIs and testing
+- **Estimated time**: 45-60 minutes
+- **Files**:
+  - `shift-left-security-with-ibm-bob.md` - Main tutorial
+  - `assets/` - Tutorial screenshots
 
 ## What is IBM Bob?
 
