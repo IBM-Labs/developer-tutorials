@@ -2,7 +2,7 @@
 name = "crewai-acp-music-agent-server"
 version = "0.1.0"
 description = "A CrewAI agent server for ACP-based multi-agent songwriting and Markdown reporting."
-requires-python = ">=3.11, <4.0"
+requires-python = ">=3.11.5, <4.0"
 dependencies = [
     "acp-sdk==1.0.1",
     "crewai[tools]>=0.95.0",
@@ -11,12 +11,21 @@ dependencies = [
 
 [tool.uv]
 constraint-dependencies = [
+    "pillow>=13.0.0",           # Pillow CVE-2026-112403 et al. (critical)
+    "soupsieve>=4.0.0",         # CVE-2026-126190 (high)
+    "oauthlib>=4.0.1",          # CVE-2026-118669, CVE-2026-49272 (high)
+    "uv>=0.13.4",               # GHSA-hq85-5cpj-mr62 (critical)
+    "filelock>=4.2.1",          # CVE-2026-112940 (high)
+    "opentelemetry-api>=1.45.2", # CVE-2026-114603, CVE-2026-126360 (medium)
+    "dnspython>=2.9.2",         # CVE-2026-128089 (high)
+    "certifi>=2026.10.18",      # CVE-2026-144304 (critical)
+    "mcp>=1.30.0",              # CVE-2026-115563 (high)
+    "urllib3>=2.8.0",           # CVE-2026-97687 (high)
     "litellm>=1.84.0",          # CVE-2026-37004, CVE-2026-49468 (critical)
     "crewai-tools>=1.15.1",     # CVE-2026-62240 (high)
     "cryptography>=50.0.0",     # CVE-2026-69247 (high), CVE-2026-69249 (high)
     "anyio>=4.14.2",           # CVE-2026-63374 (critical), CVE-2026-64847 (medium)
-    "aiohttp>=3.14.3",         # CVE-2025-69223, CVE-2026-69244 (high)
+    "aiohttp>=3.14.4",         # CVE-2025-69223, CVE-2026-69244, CVE-2026-128124..128132 (high)
     "python-multipart>=0.0.31", # CVE-2026-53539 (high), CVE-2026-53540 (low)
     "starlette>=1.3.1",        # CVE-2025-62727, CVE-2026-54283 (high)
 ]
-
