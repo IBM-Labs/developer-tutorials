@@ -3,17 +3,26 @@ name = "acp-beeai-ar-agent"
 version = "0.1.0"
 description = "A BeeAI agent server for ACP-based multi-agent songwriting and A&R critique."
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.11,<3.14"
 dependencies = [
     "acp-sdk==1.0.1",
-    "beeai-framework==0.1.29",
-    "pydantic-ai==1.106.0",
+    "beeai-framework==0.1.86",
+    "pydantic-ai==1.107.7",
     "python-dotenv==1.2.2"
 ]
 
 [tool.uv]
 constraint-dependencies = [
+    "authlib>=1.9.1",           # CVE-2026-96760, CVE-2026-114616, CVE-2026-116672 (critical/high)
+    "joserfc>=1.7.6",           # CVE-2026-119283, CVE-2026-119284 (high)
+    "pyasn1>=0.6.5",            # CVE-2026-119194..119197 (high)
+    "dnspython>=2.9.2",         # CVE-2026-128089 (high)
+    "filelock>=4.2.1",          # CVE-2026-112940 (high)
+    "opentelemetry-api>=1.45.2", # CVE-2026-114603, CVE-2026-126360 (medium)
+    "aiohttp>=3.14.4",          # CVE-2026-128124..128132 (high)
+    "json-repair>=0.60.1",      # GHSA-xf7x-x43h-rpqh (high)
     "litellm>=1.84.0",          # CVE-2026-37004, CVE-2026-49468 (critical)
+    "pydantic-ai-slim>=1.107.7", # CVE-2026-107287..107295
     "cryptography>=50.0.0",     # CVE-2026-69247 (high), CVE-2026-69249 (high)
     "anyio>=4.14.2",           # CVE-2026-63374 (critical), CVE-2026-64847 (medium)
     "mcp>=1.23.0",             # CVE-2025-66416 (high)
