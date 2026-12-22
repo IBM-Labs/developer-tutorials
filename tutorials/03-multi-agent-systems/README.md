@@ -1,6 +1,6 @@
 # Multi-Agent Systems Tutorials
 
-This directory contains tutorials on building multi-agent systems using various frameworks including CrewAI, BeeAI, ACP, AutoGen, ChatDev, and MetaGPT with IBM Watsonx.
+This directory contains tutorials on building multi-agent systems using various frameworks including CrewAI, BeeAI, AutoGen, ChatDev, and MetaGPT with IBM Watsonx.
 
 ## Prerequisites
 
@@ -23,12 +23,6 @@ Different BeeAI tutorials require **incompatible versions**. Install the specifi
 ```bash
 pip install "beeai-framework[a2a]>=0.1.36,<0.2.0"
 pip install "pydantic>=2.10,<3.0.0"
-```
-
-**For beeai_agent_server**:
-```bash
-pip install "beeai-framework==0.1.29"
-pip install "pydantic-ai==0.2.14"
 ```
 
 **For bee-ai-multi-agent-contract-management**:
@@ -87,18 +81,9 @@ Contract analysis and management with BeeAI agents.
 - **Prerequisites**: Multi-agent dependencies + beeai-framework
 - **Estimated time**: 40-50 minutes
 
-### ACP Tutorials
-
-#### 6. **ACP Tutorial** (`acp_tutorial/`)
-Framework-agnostic agent communication using ACP (Agent Communication Protocol).
-- **Topics**: Cross-framework communication, BeeAI + CrewAI integration
-- **Prerequisites**: Multi-agent dependencies + ACP SDK
-- **Estimated time**: 60-70 minutes
-- **Type**: Multi-component system (client + servers)
-
 ### AutoGen Tutorials
 
-#### 7. **AutoGen Local Multi-Agent RAG** (`autogen-local-multi-agent-rag.ipynb`)
+#### 6. **AutoGen Local Multi-Agent RAG** (`autogen-local-multi-agent-rag.ipynb`)
 Multi-agent RAG system using Microsoft's AutoGen framework.
 - **Topics**: Conversational agents, collaborative problem-solving, RAG
 - **Prerequisites**: Multi-agent dependencies + requirements-rag.txt
@@ -107,7 +92,7 @@ Multi-agent RAG system using Microsoft's AutoGen framework.
 
 ### ChatDev Tutorials
 
-#### 8. **ChatDev Watsonx Tutorial** (`chatdev_watsonx_tutorial_/`)
+#### 7. **ChatDev Watsonx Tutorial** (`chatdev_watsonx_tutorial_/`)
 Software development simulation with role-based agent team.
 - **Topics**: Software development workflow, role-based agents, code generation
 - **Prerequisites**: See tutorial-specific requirements.txt (exact version pins)
@@ -117,7 +102,7 @@ Software development simulation with role-based agent team.
 
 ### MetaGPT Tutorials
 
-#### 9. **MetaGPT Tutorial** (`metagpt_tutorial/`)
+#### 8. **MetaGPT Tutorial** (`metagpt_tutorial/`)
 Product requirement document generation using MetaGPT.
 - **Topics**: PRD generation, software planning, agent collaboration
 - **Prerequisites**: See tutorial-specific instructions
@@ -134,11 +119,6 @@ Product requirement document generation using MetaGPT.
 - **Best for**: IBM ecosystem integration, complex agent interactions
 - **Strengths**: Agent-to-agent communication, enterprise features
 - **Use cases**: Enterprise applications, distributed systems
-
-### ACP (Agent Communication Protocol)
-- **Best for**: Cross-framework agent coordination
-- **Strengths**: Framework-agnostic, standardized communication
-- **Use cases**: Hybrid systems, framework integration
 
 ### AutoGen
 - **Best for**: Conversational agents, code generation
@@ -194,20 +174,12 @@ Common agent roles in multi-agent systems:
 # For a2a tutorials
 pip install "beeai-framework[a2a]>=0.1.36,<0.2.0"
 
-# For beeai_agent_server
-pip install "beeai-framework==0.1.29"
 ```
 
 ### Issue: CrewAI import errors
 **Solution**: Ensure CrewAI is installed with tools:
 ```bash
 pip install "crewai[tools]>=0.95.0,<1.0.0"
-```
-
-### Issue: ACP SDK not found
-**Solution**: Install ACP SDK:
-```bash
-pip install "acp-sdk>=1.0.1"
 ```
 
 ### Issue: AutoGen web-surfer not working
@@ -262,11 +234,6 @@ pip install -r requirements-multiagent.txt
 - Requires BeeAI framework >=0.1.36
 - Uses client-server architecture
 - See `a2a_tutorial/a2a-tutorial.md` for detailed instructions
-
-### ACP Tutorial
-- Demonstrates cross-framework communication
-- Includes BeeAI and CrewAI agent servers
-- See `acp_tutorial/acp_tutorial.md` for setup
 
 ### ChatDev Tutorial
 - Complex setup with exact version requirements
