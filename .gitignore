@@ -23,3 +23,8 @@ build/
 
 # Node dependencies
 **/node_modules/
+
+# Python lockfiles (ignore in tutorials to prevent transitive CVE noise)
+poetry.lock
+uv.lock
+Pipfile.lock
